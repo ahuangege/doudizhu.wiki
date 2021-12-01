@@ -8,6 +8,6 @@
 <details>
     <summary>English</summary>
 
-    * [start](start_en)  
-    * [start2](start_en)
+* [start](start_en)  
+* [start2](start_en)
 </details>

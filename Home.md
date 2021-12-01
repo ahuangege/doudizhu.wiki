@@ -6,6 +6,6 @@
 <details>
     <summary>api</summary>
 
-    * [app](wiki/start)
-    * [session](wiki/start)
+* [app](wiki/start)
+* [session](wiki/start)
 </details>
